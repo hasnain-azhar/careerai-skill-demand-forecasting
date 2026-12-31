@@ -9,7 +9,7 @@ from pathlib import Path
 
 import requests
 
-KEYWORDS = ['python developer', 'java developer', 'php developer', 'frontend developer', 'backend developer', 'ui ux designer', 'database administrator', 'cyber security', 'cloud engineer', 'project manager', 'business analyst', 'sales executive', 'marketing manager', 'human resources', 'customer support', 'content writer', 'video editor', 'data entry', 'teacher', 'civil engineer']
+KEYWORDS = ['react developer', 'android developer', 'ios developer', 'wordpress developer', 'dot net developer', 'game developer', 'ai engineer', 'data engineer', 'it support', 'system administrator', 'software engineer', 'seo specialist', 'social media', 'business development', 'call center', 'customer service', 'finance manager', 'auditor', 'hr officer', 'admin officer', 'operations manager', 'supply chain', 'procurement', 'mechanical engineer', 'electrical engineer', 'architect', 'lecturer', 'nurse', 'pharmacist', 'receptionist']
 PAGES_PER_KEYWORD = 3   # start small; raise after the first test works
 DELAY_SECONDS = 2
 FIELDS = ["id", "title", "company", "location", "snippet", "salary", "type",
