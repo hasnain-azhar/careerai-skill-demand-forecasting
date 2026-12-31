@@ -1,11 +1,16 @@
-# careerai-skill-demand-forecasting
-CS4135 Data Science Technologies semester project: forecasting skill demand spikes in the Pakistani job market (Group 19)
+# CareerAI: Skill Demand Forecasting in Pakistan
+Group 19, CS4135: Hasnain Azhar (data collection), Kumail Ali (data and modelling), Aliyan Ahmad (deployment).
 
 ## Data collection
-Source permissions: `docs/source_check.md`. No site is scraped without permission.
+Run these from the project folder:
 
-## Run
-    pip install -r requirements.txt
-    python src/prepare_data.py data/raw/<file>.csv --source rozee_2024_kaggle
+    python -m pip install -r requirements.txt requests
+    python src/collect_jooble.py
+    python -c "import pandas as pd,glob; d=pd.concat([pd.read_csv(f,dtype=str) for f in glob.glob('data/raw/jooble_*.csv')]).drop_duplicates('id'); d.to_csv('data/processed/jooble_combined.csv',index=False,encoding='utf-8-sig'); print(len(d))"
+    python src/build_dataset.py
 
-Output: `data/processed/jobs.csv` and a summary of rows, missing fields and weeks covered.
+`collect_jooble.py` asks for a Jooble Pakistan API key. Never commit the key.
+Its `KEYWORDS` list currently holds the last of three search batches.
+
+Output: `data/processed/careerai_dataset.csv` (2,733 rows, 11 columns).
+See `docs/data_collection.md` for the method and limitations.
