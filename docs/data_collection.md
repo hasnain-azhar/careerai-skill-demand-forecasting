@@ -33,3 +33,5 @@ jobleads.com 1,115; tivrin.com 476; mustakbil.com 266; workable.com 149; manatal
 - Dates are heavily weighted to recent weeks (79% of the first 760 records were dated December 2026), so weekly skill trends are not reliable.
 - Descriptions are short, so many skills are missed.
 - The same vacancy may appear under different IDs.
+  
+A public Rozee.pk dataset from Kaggle (zincly, 1,031 rows, no posting dates, not collected by us) is included only in careerai_dataset_all.csv (3,764 rows).
